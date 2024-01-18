@@ -1,0 +1,2 @@
+- High-level overview of the system architecture.
+- Diagrams illustrating the components and their interactions.

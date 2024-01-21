@@ -8,3 +8,4 @@ This page will contain any libraries or dependencies that are used outside of th
 | Material UI | Gives us access to Material Design components | https://mui.com/material-ui/ |
 | Express, Mongoose, Cors, Nodemon | All apart of the server client system with setting up the database | - |
 | Concurrently | Allows for multiple commands to run in parallel | - |
+| React Auth Kit | Allows for password authentication and session management | https://authkit.arkadip.dev/ |

@@ -9,3 +9,4 @@ This page will contain any libraries or dependencies that are used outside of th
 | Express, Mongoose, Cors, Nodemon | All apart of the server client system with setting up the database | - |
 | Concurrently | Allows for multiple commands to run in parallel | - |
 | React Auth Kit | Allows for password authentication and session management | https://authkit.arkadip.dev/ |
+| JSON web token | Allows us to create web tokens to help create sessions | - |

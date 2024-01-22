@@ -5,3 +5,8 @@
 - made login and create account outlines (only functionality includes printing the console of the values inputted)
 - added backend support and connection to the database
 - added starting support for seeding fake user data
+
+#### 1/21/24 - Brandon
+- added validation checks for creating an account and logging in
+- added sessions to track when a user is logged in to restrict different pages if not logged in
+- users can fully create and login then logout of an account (passwords are currently NOT encrypted)

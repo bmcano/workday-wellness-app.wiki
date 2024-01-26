@@ -13,4 +13,4 @@ This page will contain any libraries or dependencies that are used outside of th
 | Concurrently | Allows for multiple commands to run in parallel | https://www.npmjs.com/package/concurrently |
 | Body Parser | Parses body payloads between server and client | https://www.npmjs.com/package/body-parser |
 | Cookie Parser | Used to parse session cookies | https://www.npmjs.com/package/cookie-parser |
-| BcryptJS | Allows us to encrypt password data for more security | https://www.npmjs.com/package/bcryptjs-react |
+| Bcrypt | Allows us to encrypt password data for more security | https://www.npmjs.com/package/bcrypt |

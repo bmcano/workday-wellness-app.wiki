@@ -10,3 +10,8 @@
 - added validation checks for creating an account and logging in
 - added sessions to track when a user is logged in to restrict different pages if not logged in
 - users can fully create and login then logout of an account (passwords are currently NOT encrypted)
+
+#### 1/25/24 - Brandon
+- added password encryption to users that are not stub_data
+- added navbar to screens for logged in user
+- added more skeletons of different pages from Figma designs 

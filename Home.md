@@ -1,1 +1,22 @@
-Welcome to the workday-wellness-app wiki!
+# Workday Wellness App
+
+Welcome to the official wiki for our senior design project at the University of Iowa, sponsored by State Farm Insurance.
+
+This project consists of four members:
+
+- Michael Arand
+- Brandon Cano
+- Ian Kuk
+- Rogelio Valle
+
+## Sponsor Project Background
+
+This document was supplied from State Farm and includes the background behind the project and some of their original requests/requirements.
+
+[Proposed Project Outline](https://github.com/bmcano/workday-wellness-app/files/14070741/project-proposal-workday-wellness.pdf)
+
+## Project Proposal
+
+For a more detailed overview of the project plans, please refer to the 
+[Project Proposal](https://github.com/bmcano/workday-wellness-app/files/14070742/Project.Proposal.FINAL.DRAFT.pdf).
+This proposal was written by us, group 9, to further explain what we want to achieve within this project.

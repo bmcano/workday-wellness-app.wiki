@@ -2,11 +2,23 @@
 We will be focusing on four different forms of aid. For stretching we want to focus on the neck, back, and wrists. When it comes to exercise we want to focus on simple cardio exercises.
 
 # Neck Stretches
-- Neck Flection and extension, Neck Retraction, and Neck Rotation* 
+- Neck Flection and extension
+- Neck Retraction 
+- Neck Rotation 
 # Back Stretches 
-- On the ground figure 4, hands on hip stretching, shoulder rolls, horizontal abduction, and doing a posture reminder.* 
-The Wrist Stretches we plan to use are
-- Wrist rolls, and finger palm stretches.* 
-The Simple cardio exercises we plan to use are
-- Squats, lunges, jumping jacks, and walks* 
-- We also plan to include links to how to do each stretch and exercise, and even include links to ergonomic products.*  
+- On the ground figure 4
+- Hands on hip stretching,
+- Shoulder rolls
+- Horizontal abduction 
+- Posture reminder
+# Wrist Stretches
+- Wrist rolls 
+- Finger palm stretches
+# Cardio Exercises
+- Squats 
+- Lunges 
+- Jumping Jacks 
+- Walks 
+# Other
+- Links will be done to teach how to do each stretch and exercise 
+- Links will be included for ergonomic products  

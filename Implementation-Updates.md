@@ -15,3 +15,9 @@
 - added password encryption to users that are not stub_data
 - added navbar to screens for logged in user
 - added more skeletons of different pages from Figma designs 
+
+#### 2/1/24 - Brandon (PR)
+- added friends along with a way to add and remove then
+- friend list, and able to search for them
+- start of individual public profile page
+- profile pictures initial commits (only default image right now), with base64 encoded images

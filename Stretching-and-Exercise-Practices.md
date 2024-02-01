@@ -1,5 +1,5 @@
 *Disclaimer we are not medical professionals please consult your doctor if you experience any pain*
-We will be focusing on four different forms of aid. For stretching we want to focus on the neck, back, and wrists. When it comes to exercise we want to focus on simple cardio exercises.
+<br>We will be focusing on four different forms of aid. For stretching we want to focus on the neck, back, and wrists. When it comes to exercise we want to focus on simple cardio exercises.
 
 # Neck Stretches
 - Neck Flection and extension

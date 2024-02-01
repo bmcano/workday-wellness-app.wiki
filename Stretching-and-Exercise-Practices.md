@@ -20,5 +20,6 @@
 - Jumping Jacks 
 - Walks 
 # Other
+- Reminders will be sent to stand at different times.
 - Links will be done to teach how to do each stretch and exercise 
 - Links will be included for ergonomic products  

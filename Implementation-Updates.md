@@ -21,3 +21,10 @@
 - friend list, and able to search for them
 - start of individual public profile page
 - profile pictures initial commits (only default image right now), with base64 encoded images
+
+#### 2/2/24 - Alex (PR)
+- settings page layout
+
+#### 2/2/24 - Brandon (PR)
+- adding searching functionality to find any user (not yourself)
+- wired it up to the settings page

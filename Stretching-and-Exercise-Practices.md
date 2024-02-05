@@ -3,7 +3,7 @@
 We will be focusing on four different forms of aid. For stretching we want to focus on the neck, back, and wrists. When it comes to exercise we want to focus on simple cardio exercises.
 
 ## Neck Stretches
-- Neck Flection and extension
+- Neck Flextion and extension
 - Neck Retraction 
 - Neck Rotation 
 ## Back Stretches 

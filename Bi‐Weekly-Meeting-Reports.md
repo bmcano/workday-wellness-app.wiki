@@ -1,1 +1,6 @@
-# Meeting - Tuesday 2/6/24
+## Sprint 1 (1/16/14 - 2/5/24) - Meeting: Tuesday 2/6/24
+**Report Leader: Brandon Cano**
+
+[Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/14171445/Bi-Weekly.Report.1.pdf).
+
+[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_1).

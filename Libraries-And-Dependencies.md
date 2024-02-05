@@ -18,6 +18,7 @@ This page will contain any libraries or dependencies that are used outside of th
 
 ### Python
 
-| Library | Purpose |
-| ------- | ------- |
-| pymongo | allows us to connect and access our Mongo Database and seed it with data from out JSON file(s) |
+| Library  | Purpose |
+| -------- | ------- |
+| pymongo  | allows us to connect and access our Mongo Database and seed it with data from out JSON file(s) |
+| graphviz | Is able to create pdfs of a node graphs that will act as our flow chart for showing the navigations available |

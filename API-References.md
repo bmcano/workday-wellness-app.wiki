@@ -1,0 +1,7 @@
+## Microsoft Graph API References:
+
+- [Example MS Graph API Project](https://github.com/bmcano/workday-wellness-app/files/14186899/msgraph-training-javascript_.zip) (client_id was removed)
+- [Quick Start](https://developer.microsoft.com/en-us/graph/quick-start): This allowed us to get the sample code in language of choice
+- [Getting Calendar Data](https://learn.microsoft.com/en-us/graph/api/calendar-getschedule?view=graph-rest-1.0&tabs=javascript)
+
+

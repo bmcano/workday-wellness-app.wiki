@@ -17,7 +17,7 @@ This page will contain any libraries or dependencies that are used outside of th
 | Browser Image Compression | Can compress uploaded images to help save space in the database | https://www.npmjs.com/package/browser-image-compression | 
 | @azure/identity | Allows us to use our Azure account to connect outlook | - | 
 | @microsoft/microsoft-graph-client | Allows us to connect to the Microsoft graph API | - |
-
+| @fullcalendar | Adds a calendar UI component that we can add events to | https://www.npmjs.com/package/@fullcalendar/react | 
 
 ### Python
 

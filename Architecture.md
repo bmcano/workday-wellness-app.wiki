@@ -1,6 +1,11 @@
+## High-Level System Architectural Overview
+![Workday-Wellness-High-Level-Diagram drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/606cc697-c021-4f7a-88ef-6dab607068b0)
+
+### Server Architectural Overview
+*will add image later*
+
+### Client Architectural Overview
+*will add image later*
+
 Click [here](https://github.com/bmcano/workday-wellness-app/blob/main/src/static/navigation/navigation.gv.pdf)
 to view the navigation graph for this application.
-
-We will include:
-- High-level overview of the system architecture.
-- Diagrams illustrating the components and their interactions.

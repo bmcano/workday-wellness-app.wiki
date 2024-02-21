@@ -1,23 +1,44 @@
-This page will contain any libraries or dependencies that are used outside of the native React setup.
+This page will contain any libraries or dependencies that are used in the project.
 
-### React
+### React (Client/Front-End)
 
 | Library/Tool | Purpose | Link (If applicable) |
 | ------- | ------- | ---- |
 | React Router | Help routes the user to different pages of the app | https://reactrouter.com/en/main/start/overview |
-| Material UI | Gives us access to Material Design components | https://mui.com/material-ui/ |
-| Express, Cors| Helps setup the server and allow it to connect with the client and database | - |
-| Express Session | Host sessions under the express server | https://www.npmjs.com/package/express-session |
-| Mongoose | Used to connect to the MongoDB databse | https://mongoosejs.com/docs/ |
-| Nodemon | Help with server development - will automatically refresh servers after changes | https://www.npmjs.com/package/nodemon |
 | Concurrently | Allows for multiple commands to run in parallel | https://www.npmjs.com/package/concurrently |
-| Body Parser | Parses body payloads between server and client | https://www.npmjs.com/package/body-parser |
-| Cookie Parser | Used to parse session cookies | https://www.npmjs.com/package/cookie-parser |
-| Bcrypt | Allows us to encrypt password data for more security | https://www.npmjs.com/package/bcrypt |
 | Browser Image Compression | Can compress uploaded images to help save space in the database | https://www.npmjs.com/package/browser-image-compression | 
-| @azure/identity | Allows us to use our Azure account to connect outlook | - | 
-| @microsoft/microsoft-graph-client | Allows us to connect to the Microsoft graph API | - |
-| @fullcalendar | Adds a calendar UI component that we can add events to | https://www.npmjs.com/package/@fullcalendar/react | 
+| "@emotion/react" | Simple styling for React | https://www.npmjs.com/package/@emotion/react | 
+| "@emotion/styled": "^11.11.0", | | | 
+| "@fullcalendar/.." | Can display a calendar with events - includes multiple different modules | https://www.npmjs.com/package/@fullcalendar/react |
+| "@mui/.." | Material ui components | https://mui.com/material-ui/ |
+| "@testing-library/.." | Unit testing library | https://www.npmjs.com/package/@testing-library/jest-dom | 
+| "browser-image-compression" | Allows us to compress images to a certain file size | https://www.npmjs.com/package/browser-image-compression |
+| "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
+| "localforage": "^1.10.0", | | |
+| "match-sorter": "^6.3.3", | | |
+| "mongodb": "^6.3.0", | | |
+| "react": "^18.2.0", | | |
+| "react-dom": "^18.2.0", | | |
+| "react-router-dom": "^6.21.2", | | |
+| "react-scripts": "5.0.1", | | |
+| "react-toastify": "^10.0.4", | | |
+| "sort-by": "^1.2.0", | | |
+
+### Node.js (Server/Back-End)
+
+| Library | Purpose | Link |
+| --------| ------- | ---- |
+| "@azure/identity" | Verifies identity of Outlook user, gets device code | https://www.npmjs.com/package/@azure/identity |
+| "@microsoft/microsoft-graph-client" | Retrieves data from MS Graph API | *see references page* |
+| "bcrypt" | Encryption of user passwords | https://www.npmjs.com/package/bcrypt |
+| "body-parser" | JSON parsing config | https://www.npmjs.com/package/body-parser |
+| "cookie-parser" | Basic server cookies | https://www.npmjs.com/package/cookie-parser |
+| "cors" | Config for server URL and allowed methods | https://expressjs.com/en/resources/middleware/cors.html | 
+| "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
+| "express" | What runs the `node.js` server | https://www.npmjs.com/package/express |
+| "express-session" | Configs the session management for the server | https://www.npmjs.com/package/express-session |
+| "mongoose" | Connects to the MongoDB Server | https://mongoosejs.com/docs/ |
+| "nodemon" | Help with server development - will automatically refresh servers after changes | https://www.npmjs.com/package/nodemon |
 
 ### Python
 

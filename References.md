@@ -4,4 +4,11 @@
 - [Quick Start](https://developer.microsoft.com/en-us/graph/quick-start): This allowed us to get the sample code in language of choice
 - [Getting Calendar Data](https://learn.microsoft.com/en-us/graph/api/calendar-getschedule?view=graph-rest-1.0&tabs=javascript)
 
+## Material UI:
+
+- [Component Code Examples](https://mui.com/material-ui/all-components/)
+
+## Free SVG Icons:
+
+- [UX Wing](https://uxwing.com/)
 

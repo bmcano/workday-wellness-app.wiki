@@ -13,7 +13,8 @@ This page will contain any libraries or dependencies that are used in the projec
 | "@testing-library/.." | Unit testing library | https://www.npmjs.com/package/@testing-library/jest-dom | 
 | "browser-image-compression" | Allows us to compress images to a certain file size | https://www.npmjs.com/package/browser-image-compression |
 | "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
-| "react": "^18.2.0", | Controls user interface | https://www.npmjs.com/package/react |
+| "moment-timezone" | Allows us to check a preset date to now to see if it has happened yet or not | https://www.npmjs.com/package/moment-timezone |
+| "react" | Controls user interface | https://www.npmjs.com/package/react |
 
 ### Node.js (Server/Back-End)
 

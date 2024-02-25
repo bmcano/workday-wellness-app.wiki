@@ -10,7 +10,8 @@
 
 - [Component Code Examples](https://mui.com/material-ui/all-components/)
 
-## Free SVG Icons:
+## Free SVG Icons and Editor:
 
 - [UX Wing](https://uxwing.com/)
+- [SVG Editor](www.vecteezy.com)
 

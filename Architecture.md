@@ -12,4 +12,4 @@ Click [here](https://github.com/bmcano/workday-wellness-app/blob/main/src/static
 to view the navigation graph for this application.
 
 ### Outlook and UI Calendar Interactions
-*will add image once calendar is done*
+![Calendar drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/40944469-b562-49d6-b98b-ad341ed47837)

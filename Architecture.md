@@ -2,7 +2,8 @@
 ![Workday-Wellness-High-Level-Diagram drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/606cc697-c021-4f7a-88ef-6dab607068b0)
 
 ### Server Architectural Overview
-*will add image later*
+![Server-Overview drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/2d54bae1-cfbc-4be5-8c37-15a90252eee2)
+
 
 ### Client Architectural Overview
 *will add image later*

@@ -1,1 +1,18 @@
-Production 
+## Client
+
+For hosting of the client, we utilized `GitHub Pages` as our source for deploying our React app.
+
+In order to accomplish this, we utilized a library called `gh-pages`.
+The link for the instructions and documentation can be found [here](https://github.com/gitname/react-gh-pages).
+
+The steps for deployment are as follows:
+- In the `production` branch, pull the update changes from main: `git pull origin main`
+- Verify everything is working as intended on `localhost`
+- Run `npm run deploy`, which will then compile the app and upload the changes to the `gh-pages` branch, this is deployment is connected to
+
+### Issues and Solutions
+
+- Home page not loading on GitHub Pages: https://stackoverflow.com/questions/58228017/react-router-v4-cant-load-page-on-github-pages/58280415#58280415
+- Not able to find any other page other than Home page: https://github.com/rafgraph/spa-github-pages?tab=readme-ov-file
+
+## Server 

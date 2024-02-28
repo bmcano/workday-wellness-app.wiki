@@ -9,6 +9,7 @@ The steps for deployment are as follows:
 - In the `production` branch, pull the update changes from main: `git pull origin main`
 - Verify everything is working as intended on `localhost`
 - Run `npm run deploy`, which will then compile the app and upload the changes to the `gh-pages` branch, this is deployment is connected to
+- Merge changes in `production` back into `main`
 
 ### Issues and Solutions
 

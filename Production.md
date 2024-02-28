@@ -1,4 +1,8 @@
-## Client
+## App
+
+This project can be found at: https://bmcano.github.io/workday-wellness-app/
+
+## Client Deployment
 
 For hosting of the client, we utilized `GitHub Pages` as our source for deploying our React app.
 

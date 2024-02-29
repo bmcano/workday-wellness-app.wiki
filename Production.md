@@ -25,3 +25,5 @@ The steps for deployment are as follows:
 - Using `Mongo Atlas`
 
 ## Server 
+
+- Using `Render`

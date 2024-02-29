@@ -20,4 +20,8 @@ The steps for deployment are as follows:
 - Home page not loading on GitHub Pages: https://stackoverflow.com/questions/58228017/react-router-v4-cant-load-page-on-github-pages/58280415#58280415
 - Not able to find any other page other than Home page: https://github.com/rafgraph/spa-github-pages?tab=readme-ov-file
 
+## Database Deployment
+
+- Using `Mongo Atlas`
+
 ## Server 

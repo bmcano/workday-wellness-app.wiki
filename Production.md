@@ -23,7 +23,29 @@ The steps for deployment are as follows:
 ## Database Deployment
 
 - Using `Mongo Atlas`
+- [Mongo Atlas Login](https://account.mongodb.com/account/login?n=https%3A%2F%2Fcloud.mongodb.com%2Fv2%2F65dfbe05f30cce550a697a97&nextHash=%23clusters&signedOut=true)
+
+### Database Notes
+
+- We could prepopulate the database with stub data as we do with localhost, just for the sake of demoing
+
 
 ## Server 
 
 - Using `Render`
+- [Render Login](https://dashboard.render.com/)
+
+The steps for deployment are as follows:
+- In the `production` branch, pull the update changes from main: `git pull origin main`
+- Verify everything is working as intended on `localhost`
+- On the Render project dashboard, redeploy on the latest commit to the `production` branch
+- Merge changes in `production` back into `main`
+
+### Issues and Solutions
+
+#### Session Memory Leak:
+During initial deployment the server runs mostly as intended, but the `req.session._id` implementation for session management does not work because the logs state that using Express session causes memory leaks in production.
+
+The current potential solution is utilizing the `JsonWebToken` library and reworking the entire server implementation. **WIP**
+
+

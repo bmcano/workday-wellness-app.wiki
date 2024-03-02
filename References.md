@@ -19,3 +19,5 @@
 
 - [Draw.io](https://draw.io/)
 
+## Embedded AI Chatbot
+- [Pickaxe](https://beta.pickaxeproject.com/)

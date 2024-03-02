@@ -21,3 +21,4 @@
 
 ## Embedded AI Chatbot
 - [Pickaxe](https://beta.pickaxeproject.com/)
+- [Workday Wellness AI](https://beta.pickaxeproject.com/axe?id=Workday_Wellness_Assistant_LGKZX)

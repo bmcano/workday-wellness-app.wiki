@@ -20,6 +20,6 @@
 - [Draw.io](https://draw.io/)
 
 ## Embedded AI Chatbot
-- [Pickaxe](https://beta.pickaxeproject.com/)
-- [Workday Wellness AI](https://beta.pickaxeproject.com/axe?id=Workday_Wellness_Assistant_LGKZX)
-- [How to create and embed pickaxe](https://beta.pickaxeproject.com/builder)
+- [Pickaxe](https://beta.pickaxeproject.com/) : Tool used to create a chat bot that we trained with our recommended exercises 
+- [Workday Wellness AI](https://beta.pickaxeproject.com/axe?id=Workday_Wellness_Assistant_LGKZX) : share link for our embedded AI from pickage
+- [How to create and embed pickaxe](https://beta.pickaxeproject.com/builder) : Guide to create and embed chatbot

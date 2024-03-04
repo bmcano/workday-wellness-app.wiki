@@ -19,7 +19,7 @@
 ## Sprint 3 (2/20/24 - 3/4/24)
 ### TA Meeting: Tuesday 3/5/24
 ### State Farm Meeting: Thursday 3/7/24
-**Report Leader: TBD*
+**Report Leader: Ian Kuk**
 
 [Bi-Weekly Report (pdf)]().
 

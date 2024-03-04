@@ -12,7 +12,7 @@
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_2).
 
-## Sprint 2 (2/20/24 - 3/4/24) - Meeting: Tuesday 2/20/24
+## Sprint 3 (2/20/24 - 3/4/24) - Meeting: Tuesday 3/5/24
 **Report Leader: TBD*
 
 [Bi-Weekly Report (pdf)]().

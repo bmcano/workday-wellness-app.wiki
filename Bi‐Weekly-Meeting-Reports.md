@@ -21,6 +21,6 @@
 ### State Farm Meeting: Thursday 3/7/24
 **Report Leader: Ian Kuk**
 
-[Bi-Weekly Report (pdf)]().
+[Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/14486453/Bi-Weekly.Report.3.pdf)
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_3).

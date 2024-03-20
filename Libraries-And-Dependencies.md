@@ -11,19 +11,17 @@ This page will contain any libraries or dependencies that are used in the projec
 | "@testing-library/.." | Unit testing library | https://www.npmjs.com/package/@testing-library/jest-dom | 
 | "browser-image-compression" | Allows us to compress images to a certain file size | https://www.npmjs.com/package/browser-image-compression |
 | "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
-| "localforage" | *check dependency* | - |
-| "match-sorter" | *check dependency* | - |
+| "match-sorter" | *currently usused* - Helps improve matching algorithms for sorting large list of items | https://www.npmjs.com/package/match-sorter |
 | "moment" | Allows us to check a preset date to now to see if it has happened yet or not | https://www.npmjs.com/package/moment |
 | "moment-timezone" | Allows us to check a preset date to now to see if it has happened yet or not within a specified time-zone | https://www.npmjs.com/package/moment-timezone |
-| "mongodb" | *check dependency* | - |
 | "react" | Framework used to make front-end web app | https://www.npmjs.com/package/react |
 | "react-datepicker" | React component to pick a date | https://www.npmjs.com/package/react-datepicker |
 | "react-modal" | React component to have pop up windows | https://www.npmjs.com/package/react-modal |
 | "react-router-dom" | Routes the user to different pages of the app | https://reactrouter.com/en/main/start/overview |
 | "react-scripts" | Allows us to add custom scripts for development purposes | https://www.npmjs.com/package/react-scripts |
 | "react-toastify" | Shows a quick popup message | https://www.npmjs.com/package/react-toastify |
-| "sort-by" | *check dependency* | - |
 | "web-vitals" | Created with project, can help check app vitals | https://www.npmjs.com/package/web-vitals |
+<!-- | "localforage" | *localStorage but better for offline* | - | -->
 
 ### Node.js (Server/Back-End)
 

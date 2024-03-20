@@ -8,6 +8,7 @@
 | _id**      | 'Object'   | true     |
 | email**    | `String`   | true     |
 | password   | `String`   | true     |
+| password_reset | `String` | false  | 
 | first_name | `String`   | true     |
 | last_name  | `String`   | true     |
 | stub_data  | `Boolean`  | false    |

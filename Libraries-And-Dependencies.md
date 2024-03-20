@@ -35,12 +35,11 @@ This page will contain any libraries or dependencies that are used in the projec
 | "cors" | Config for server URL and allowed methods | https://expressjs.com/en/resources/middleware/cors.html | 
 | "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
 | "express" | What runs the `node.js` server | https://www.npmjs.com/package/express |
-| "express-session" | Configs the session management for the server | https://www.npmjs.com/package/express-session |
-| "gh-pages" | Used to get client online and operational for production | - |
-| "jsonwebtoken" | Creates token to authenticate a logged in user | - | 
+| "gh-pages" | Used to get client online and operational for production | https://www.npmjs.com/package/gh-pages |
+| "jsonwebtoken" | Creates token to authenticate a logged in user | https://www.npmjs.com/package/jsonwebtoken | 
 | "mongoose" | Connects to the MongoDB Server | https://mongoosejs.com/docs/ |
-| "nodemon" | Help with server development - will automatically refresh servers after changes | https://www.npmjs.com/package/nodemon |
 | "nodemailer" | emailing to the user email - helps send emails to the user | https://nodemailer.com/ |
+| "nodemon" | Help with server development - will automatically refresh servers after changes | https://www.npmjs.com/package/nodemon |
 
 ### Python
 

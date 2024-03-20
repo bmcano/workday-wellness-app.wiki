@@ -4,17 +4,26 @@ This page will contain any libraries or dependencies that are used in the projec
 
 | Library/Tool | Purpose | Link (If applicable) |
 | ------- | ------- | ---- |
-| React Router | Help routes the user to different pages of the app | https://reactrouter.com/en/main/start/overview |
 | Concurrently | Allows for multiple commands to run in parallel | https://www.npmjs.com/package/concurrently |
-| Browser Image Compression | Can compress uploaded images to help save space in the database | https://www.npmjs.com/package/browser-image-compression | 
 | "@emotion/react" | Simple styling for React | https://www.npmjs.com/package/@emotion/react | 
 | "@fullcalendar/.." | Can display a calendar with events - includes multiple different modules | https://www.npmjs.com/package/@fullcalendar/react |
 | "@mui/.." | Material ui components | https://mui.com/material-ui/ |
 | "@testing-library/.." | Unit testing library | https://www.npmjs.com/package/@testing-library/jest-dom | 
 | "browser-image-compression" | Allows us to compress images to a certain file size | https://www.npmjs.com/package/browser-image-compression |
 | "dotenv" | Allows use of `.env` file | https://www.npmjs.com/package/dotenv |
-| "moment-timezone" | Allows us to check a preset date to now to see if it has happened yet or not | https://www.npmjs.com/package/moment-timezone |
-| "react" | Controls user interface | https://www.npmjs.com/package/react |
+| "localforage" | *check dependency* | - |
+| "match-sorter" | *check dependency* | - |
+| "moment" | Allows us to check a preset date to now to see if it has happened yet or not | https://www.npmjs.com/package/moment |
+| "moment-timezone" | Allows us to check a preset date to now to see if it has happened yet or not within a specified time-zone | https://www.npmjs.com/package/moment-timezone |
+| "mongodb" | *check dependency* | - |
+| "react" | Framework used to make front-end web app | https://www.npmjs.com/package/react |
+| "react-datepicker" | React component to pick a date | https://www.npmjs.com/package/react-datepicker |
+| "react-modal" | React component to have pop up windows | https://www.npmjs.com/package/react-modal |
+| "react-router-dom" | Routes the user to different pages of the app | https://reactrouter.com/en/main/start/overview |
+| "react-scripts" | Allows us to add custom scripts for development purposes | https://www.npmjs.com/package/react-scripts |
+| "react-toastify" | Shows a quick popup message | https://www.npmjs.com/package/react-toastify |
+| "sort-by" | *check dependency* | - |
+| "web-vitals" | Created with project, can help check app vitals | https://www.npmjs.com/package/web-vitals |
 
 ### Node.js (Server/Back-End)
 

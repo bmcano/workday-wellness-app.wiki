@@ -1,26 +1,27 @@
 # JSON Stub Testing
 *WIP - situations will be added as new features are implemented*
 
-All information relating to the specific data seeded and how to find the different scenarios will be found in the `stubs.json` file [here](https://github.com/bmcano/workday-wellness-app/blob/main/db/stub_data/stubs.json).
+For both the Users and Statistics tables, we have 50 fake users, mostly for the sake of populating a database for testing purposes.
+Most of these stubs will be defaults, and only some will have the different scenarios listed.
+The subsections in each table will identify the different stub files and what their purpose is.
 
 ## Users
-
-There will be a lot of fake user data that will be seeded into the database, most of which are just default new user cases for the sake of populating for the demo.
 
 The two main users for the demo will be:
 - `john@example.com`: Will act as the default brand new user with all default attributes
 - `alice@example.com`: Will act as an active user that has all their preferences set and up to date
 
-The following sections will highlight the different situations that would be good to view for testing various features
 
 ### Calendars
-- Empty calendar
-- "Synced" Outlook calendar (light schedule) but no exercise events added
-- "Synced" Outlook calendar (busy schedule) but no exercise events added
-- "Synced" Outlook calendar and exercise recommendations (at the various levels of intensity - *WIP*)
-- Only exercise events on the calendar
+`../db/stub_data/calendars/calendars_{xy}.json`
+- `calendars_00.json` - Empty calendar
+- `calendars_01.json` - "Synced" Outlook calendar (for current month), but no exercises
 
-### Exercises Preferences
+### Exercises
+`../db/stub_data/exercises/exercises_{xy}.json`
+- `exercises_00.json` -
+- `exercises_00.json` -
+- `exercises_00.json` -
 - Preferences are all defaults
 - Preferences have some items enabled/disabled
 - Preferences have some modified values 
@@ -31,9 +32,7 @@ The following sections will highlight the different situations that would be goo
 - User with one friend
 - User with many friends
 
-### Profile
-- Default profile picture
-- A custom uploaded profile picture
+## Statistics
 
 # Unit Testing
 *will add details about unit testing once it is utilized*

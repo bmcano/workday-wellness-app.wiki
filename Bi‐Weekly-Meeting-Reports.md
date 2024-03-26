@@ -30,3 +30,12 @@
 [Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/14486453/Bi-Weekly.Report.3.pdf)
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_3).
+
+## Sprint 4 (3/5/24 - 3/25/24)
+### Mid-Semester Presentations:
+- TA/Professor: Tuesday 3/26/24 - 2:00pm-2:15pm
+- State Farm: Thursday 3/28/24 - 2:00pm-2:30pm
+
+[Mid-Semester Report.pptx](https://github.com/bmcano/workday-wellness-app/files/14751546/Senior.Deisgn.Mid.Semester.Report.pptx)
+
+[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_4).

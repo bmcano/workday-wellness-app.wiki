@@ -4,23 +4,25 @@
 
 Note: every MongoDB table has by default an `_id`, which will be omitted from these tables, unless we have one as a reference.
 
-### `users` table:
-| value      | type       | required |
-| ---------- | ---------- | -------- |
-| email**    | `String`   | `true`   |
-| password   | `String`   | `true`   |
-| password_reset | `String` | `false` | 
-| first_name | `String`   | `true`   |
-| last_name  | `String`   | `true`   |
-| join_date  | `Date`     | `true`   |
-| linkedIn_link | `String` | `true`  |
-| about      | `String` | `true`  |
-| birthday   | `Date` | `true`  |
-| stub_data  | `Boolean`  | `false`  |
-| friends    | `[String]` | `true`   |
-| profile_picture | `String` | `true` |
-| exercises | `ExerciseSchema` | `true` |
-| calendar | `[CalendarSchema]` | `true` |
+## `users` table:
+
+### `UserSchema`:
+| value           | type       | required | default |
+| --------------- | ---------- | -------- | ------- |
+| email**         | `String`   | `true`   | -       |  
+| password        | `String`   | `true`   | -       |
+| password_reset  | `String`   | `false`  | -       |
+| first_name      | `String`   | `true`   | -       |
+| last_name       | `String`   | `true`   | -       |
+| join_date       | `Date`     | `true`   | -       |
+| linkedIn_link   | `String`   | `true`   | `""`    |
+| about           | `String`   | `true`   | `""`    |
+| birthday        | `Date`     | `true`   | `""`    |
+| stub_data       | `Boolean`  | `false`  | -       |
+| friends         | `[String]` | `true`   | `[]`    |
+| profile_picture | `String`   | `true`   | `""`    |
+| exercises       | `ExerciseSchema`   | `true` | -       |
+| calendar        | `[CalendarSchema]` | `true` | `[]`    |
 
 Notes: 
  - stub_data: only used in the JSON files that have fakes users to avoid password encryption
@@ -66,10 +68,24 @@ isEnabled: { type: Boolean, default: true }
 
 ### `CalendarSchema` schema:
 
-| value | type     | required |
-| ----- | -------- | -------- |
-| title | `String` | true     |
-| start | `Date`   | true     |
-| end   | `Date`   | true     |
+| value       | type      | required | default |
+| ----------- | --------- | -------- | ------- |
+| title       | `String`  | `true`   | -       |
+| start       | `Date`    | `true`   | -       |
+| end         | `Date`    | `true`   | -       |
+| isExercise  | `Boolean` | `true`   | `false` |
+| hasOccurred | `Boolean` | `true`   | `false` |
 
-Date object is formatted as `2024-02-01T16:00:00.000Z` and we default to using `CST`
+## `notifications` table:
+
+### `NotificationsSchema`:
+
+| value       | type      | required | default |
+| ----------- | --------- | -------- | ------- |
+| userId      | `ref: 'user'` | `true`   | -       |
+| email       | `String`  | `true`   | -       |
+| title       | `String`  | `true`   | -       |
+| message     | `String`  | `true`   | -       |
+| hasAccept   | `Boolean` | `true`   | `false` |
+| acceptType  | `String`  | `false`  | -       |
+| isRead      | `Boolean` | `true`   | `false` |

@@ -20,3 +20,15 @@ This document was supplied from State Farm and includes the background behind th
 For a more detailed overview of the project plans, please refer to the 
 [Project Proposal](https://github.com/bmcano/workday-wellness-app/files/14070742/Project.Proposal.FINAL.DRAFT.pdf).
 This proposal was written by us, group 9, to further explain what we want to achieve within this project.
+
+## Project Report
+
+*Work in progress*
+
+## Project Highlight Video
+
+*Work in progress*
+
+## Project Poster Board
+
+*Work in progress*

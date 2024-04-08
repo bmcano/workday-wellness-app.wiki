@@ -8,4 +8,3 @@
 
 #### Production:
 - Environment variables still not working for GitHub pages
-- When waiting for a server call the client will be on a unloaded home page even if they need to login 

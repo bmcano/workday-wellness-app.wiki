@@ -47,6 +47,6 @@
 
 **Report Leader: Brandon Cano**
 
-[Bi-Weekly Report (pdf)]()
+[Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/14908415/Bi-Weekly.Report.4.pdf)
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_5).

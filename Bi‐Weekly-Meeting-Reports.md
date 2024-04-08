@@ -49,4 +49,4 @@
 
 [Bi-Weekly Report (pdf)]()
 
-[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_4).
+[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_5).

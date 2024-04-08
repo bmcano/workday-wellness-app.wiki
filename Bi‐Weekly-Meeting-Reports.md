@@ -39,3 +39,14 @@
 [Mid-Semester Report.pptx](https://github.com/bmcano/workday-wellness-app/files/14751546/Senior.Deisgn.Mid.Semester.Report.pptx)
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_4).
+
+## Sprint 5 (3/26/24 - 4/8/24)
+### Recap Meetings:
+- TA/Professor: Tuesday 4/9/24 - 2:00pm-2:15pm
+- State Farm: Thursday 4/11/24 - 2:00pm-2:30pm
+
+**Report Leader: Brandon Cano**
+
+[Bi-Weekly Report (pdf)]()
+
+[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_4).

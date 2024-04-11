@@ -2,6 +2,7 @@
 
 #### General:
 - External link modal is not transparent in the background like the other 5 are (it uses the same CSS styles)
+- Doing "Add event" when no selecting an item will send a (no subject) event to outlook but not the application calendar
 
 #### Production:
 - Environment variables still not working for GitHub pages

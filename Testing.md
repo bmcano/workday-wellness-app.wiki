@@ -51,6 +51,24 @@ In the main `statistics.json` file we randomly give streak values to people and 
 - `statistics_03.json` - 10 completed
 - `statistics_04.json` - 25 completed
 
+## Schedule 
+
+In the main `schedules.json` file we set only a few schedules just because there's only a few cases to test
+
+- `john@example.com`: No set schedule, is just the defaults
+- `alice@example.com`: Has a slightly modify consistent schedule
+- `bob@example.com`: Has a consistent modified schedule, with Fridays off
+- `emma@example.com`: Has a random work schedule
+- `mike@example.com`: Has a schedule where his start times occur after end times
+
+## Status
+
+In the main `status.json` file we have a few different users showing statuses
+- `john@example.com`: No status
+- `alice@example.com`: Has her own, and then a friend has one
+- `bob@example.com`: Has multiple statuses, only shows the most recent one
+- `emma@example.com`: Has a few friends with statuses
+
 # Unit Testing
 Files in the `../src/util/` directory will all have a test file to test all the functions.
 

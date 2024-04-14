@@ -13,7 +13,7 @@
 ## Free SVG Icons and Editor:
 
 - [UX Wing](https://uxwing.com/)
-- [SVG Editor](www.vecteezy.com)
+- [SVG Editor](https://www.vecteezy.com)
 
 ## Diagram Creator for Documentation:
 

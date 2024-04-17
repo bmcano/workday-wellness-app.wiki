@@ -6,11 +6,7 @@
 
 
 ### Client Architectural Overview
-*will add image later*
-
-### Page Navigation
-Click [here](https://github.com/bmcano/workday-wellness-app/blob/main/src/static/navigation/navigation.gv.pdf)
-to view the navigation graph for this application.
+![client](https://github.com/bmcano/workday-wellness-app/assets/86251671/6dfa543f-18f4-4f6b-a6ba-cf934c44adfb)
 
 ### Outlook and UI Calendar Interactions
 ![Calendar drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/40944469-b562-49d6-b98b-ad341ed47837)

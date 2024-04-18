@@ -29,7 +29,6 @@ The steps for deployment are as follows:
 
 - We could prepopulate the database with stub data as we do with localhost, just for the sake of demoing
 
-
 ## Server 
 
 - Using `Render`
@@ -40,12 +39,3 @@ The steps for deployment are as follows:
 - Verify everything is working as intended on `localhost`
 - On the Render project dashboard, redeploy on the latest commit to the `production` branch
 - Merge changes in `production` back into `main`
-
-### Issues and Solutions
-
-#### Session Memory Leak:
-During initial deployment the server runs mostly as intended, but the `req.session._id` implementation for session management does not work because the logs state that using Express session causes memory leaks in production.
-
-The current potential solution is utilizing the `JsonWebToken` library and reworking the entire server implementation. **WIP**
-
-

@@ -38,6 +38,17 @@
 
 [Mid-Semester Report.pptx](https://github.com/bmcano/workday-wellness-app/files/14751546/Senior.Deisgn.Mid.Semester.Report.pptx)
 
+<details>
+<summary>Mid-Semester Demo Video</summary>
+<br>
+
+https://github.com/bmcano/workday-wellness-app/assets/86251671/fe6c7845-47a4-44a0-86fd-227587359242
+
+</details>
+
+
+
+
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_4).
 
 ## Sprint 5 (3/26/24 - 4/8/24)

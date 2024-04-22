@@ -50,3 +50,19 @@
 [Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/14908415/Bi-Weekly.Report.4.pdf)
 
 [View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_5).
+
+## Sprint 6 (4/9/24 - 4/22/24)
+### Recap Meetings:
+- TA/Professor: Tuesday 4/23/24 - 2:00pm-2:15pm
+- State Farm: Thursday 4/25/24 - 2:00pm-2:30pm
+
+**Report Leader: Brandon Cano**
+
+[Bi-Weekly Report (pdf)](https://github.com/bmcano/workday-wellness-app/files/15064038/Bi-Weekly.Report.5.pdf)
+
+[View the release/tag details here](https://github.com/bmcano/workday-wellness-app/releases/tag/sprint_6).
+
+## Sprint 7 (4/23/24 - 5/3/24)
+### Presentations:
+- ECE Department: Friday 5/3/24
+- State Farm: Thursday 5/2/24

@@ -1,5 +1,4 @@
 # JSON Stub Testing
-*WIP - situations will be added as new features are implemented*
 
 For both the Users and Statistics tables, we have 50 fake users, mostly for the sake of populating a database for testing purposes.
 Most of these stubs will be defaults, and only some will have the different scenarios listed.

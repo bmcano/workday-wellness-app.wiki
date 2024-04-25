@@ -27,7 +27,7 @@ This proposal was written by us, group 9, to further explain what we want to ach
 
 ## Project Poster Board
 
-*Work in progress*
+[Download PDF](https://github.com/bmcano/workday-wellness-app/files/15119786/poster_final_draft.pdf)
 
 ## Project Highlight Video
 

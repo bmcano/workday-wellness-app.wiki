@@ -23,7 +23,8 @@ This proposal was written by us, group 9, to further explain what we want to ach
 
 ## Project Final Report
 
-*Work in progress*
+[Download PDF](https://github.com/bmcano/workday-wellness-app/files/15120150/Final.Report_.Final.Draft.pdf)
+
 
 ## Project Final Presentation
 

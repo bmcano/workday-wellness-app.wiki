@@ -28,7 +28,7 @@ This proposal was written by us, group 9, to further explain what we want to ach
 
 ## Project Final Presentation
 
-*Work in progress*
+[Download PPTX](https://github.com/bmcano/workday-wellness-app/files/15191611/state.farm.presentation.pptx)
 
 ## Project Poster Board
 

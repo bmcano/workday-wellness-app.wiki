@@ -1,3 +1,5 @@
+This page holds all the diagrams that were created, for a more detailed explanation of everything view the [final report](https://github.com/bmcano/workday-wellness-app/wiki#project-final-presentation).
+
 ## High-Level System Architectural Overview
 ![Workday-Wellness-High-Level-Diagram drawio](https://github.com/bmcano/workday-wellness-app/assets/86251671/75e1e1a3-0587-4683-81bf-e373aa163963)
 

@@ -36,4 +36,4 @@ This proposal was written by us, group 9, to further explain what we want to ach
 
 ## Project Highlight Video
 
-*Work in progress*
+*too large to upload*

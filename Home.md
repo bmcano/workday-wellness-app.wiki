@@ -36,4 +36,4 @@ This proposal was written by us, group 9, to further explain what we want to ach
 
 ## Project Highlight Video
 
-*too large to upload*
+[Click to view](https://drive.google.com/file/d/1sWn0tazPiH6WkrVK7KHrI7D7JCRsy6Lw/view?usp=sharing)
